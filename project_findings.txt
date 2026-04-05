@@ -1,0 +1,43 @@
+Key Findings
+
+1. Sales distribution is highly right-skewed.
+Most transactions are relatively small, while a much smaller number of orders have very high sales values.
+
+2. Technology is the strongest overall category.
+It performs best in both total sales and total profit.
+
+3. Office Supplies leads in quantity sold, but not in total sales.
+This suggests that it is more of a high-volume, lower-value category.
+
+4. Sales are moderately concentrated across sub-categories.
+The top 5 sub-categories generate about 56.2% of total sales, which means a relatively small number of product groups drive a large share of revenue.
+
+5. Tables appears to be a weak sub-category from a profitability perspective.
+Although it generates fairly high sales, both its average and median profit are negative.
+
+6. Higher discount levels are linked to lower average profit.
+Orders with discounts above 20% are unprofitable on average.
+
+7. Sales change noticeably over time, with stronger performance toward the end of the year.
+The later years also show higher peaks, which suggests an overall upward trend.
+
+8. The West region performs best in both sales and profit.
+The Central region brings in more sales than the South, but less profit, which points to weaker profitability.
+
+
+Business Recommendations
+
+1. Reconsider the current discount strategy.
+Since discounts above 20% are unprofitable on average, it would be worth reviewing whether these discount levels are really worth offering.
+
+2. Take a closer look at the Tables sub-category.
+It generates solid sales but poor profit, which may point to pricing, discounting, or cost-related issues.
+
+3. Focus on the strongest sub-categories.
+A relatively small number of product groups drive most of the revenue, so these areas should be protected and prioritized.
+
+4. Use both sales and profit when evaluating performance.
+Sales alone do not give the full picture, since some products and regions bring in revenue without generating strong profit.
+
+5. Investigate regional profitability more closely.
+The Central region seems weaker in profit relative to its sales, so it would be useful to understand what is causing that pattern.
